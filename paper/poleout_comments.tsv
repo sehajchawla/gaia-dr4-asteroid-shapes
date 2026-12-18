@@ -1,0 +1,9 @@
+# number	comment for Table 4 (pole outliers); read by make_tables.py
+32	D23, DR4 agree; nearer mirror of ref.
+88	AO-based ref.; unexplained
+95	D23, DR4 agree
+104	DR4 agrees
+191	ref. is Gaia DR2; DR4 agrees
+201	no other solution agrees
+238	Gaia DR2 (\v{D}urech 2019) agrees
+349	nearer mirror of ref.

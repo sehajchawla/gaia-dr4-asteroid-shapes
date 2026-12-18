@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.blg
+*.out
+lcdb_run.log
+fetch.log
+paper/main.bbl

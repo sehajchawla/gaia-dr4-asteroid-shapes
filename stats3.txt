@@ -1,0 +1,147 @@
+N 1301 size_ok 448 sig 117 shape_ok 91
+Deq range size_ok 41.46666910947764 921.246360108166 median 88.97331925031817
+rho_med median 0.2240231169865837 n median 33.0 transits 48021
+SPHERE N 42 med 0.998 rms 0.044 MAD 0.019 chi2/N cal 0.99
+Dsph rms 0.137 med 1.021
+c/a N 42 r 0.901 rms 0.065 medoff -0.016
+  adeona       0.932 rho=0.56 sig=False
+  themis       0.955 rho=0.70 sig=True
+  eugenia      0.958 rho=0.89 sig=True
+  lamberta     0.960 rho=0.60 sig=True
+  athamantis   0.963 rho=0.65 sig=False
+  nemausa      0.963 rho=0.71 sig=True
+  thisbe       0.964 rho=0.84 sig=True
+  flora        0.974 rho=0.80 sig=False
+  fortuna      0.978 rho=1.02 sig=True
+  vesta        0.979 rho=2.61 sig=True
+  hygiea       0.979 rho=1.65 sig=True
+  euphrosyne   0.979 rho=0.97 sig=True
+  ceres        0.981 rho=3.22 sig=True
+  europa       0.982 rho=1.28 sig=True
+  amphitrite   0.982 rho=0.82 sig=True
+  davida       0.984 rho=1.05 sig=True
+  nemesis      0.988 rho=0.74 sig=False
+  interamnia   0.989 rho=1.06 sig=True
+  sylvia       0.994 rho=0.97 sig=True
+  eunomia      0.996 rho=1.14 sig=True
+  juno         0.997 rho=1.83 sig=True
+  ino          0.999 rho=0.66 sig=False
+  doris        0.999 rho=0.73 sig=True
+  bamberga     1.003 rho=0.94 sig=False
+  victoria     1.007 rho=0.65 sig=True
+  elektra      1.008 rho=0.66 sig=True
+  metis        1.009 rho=0.85 sig=True
+  hebe         1.011 rho=0.98 sig=True
+  pallas       1.011 rho=2.16 sig=True
+  melpomene    1.011 rho=0.73 sig=True
+  parthenope   1.014 rho=0.75 sig=False
+  egeria       1.017 rho=0.91 sig=True
+  daphne       1.019 rho=0.77 sig=True
+  eleonora     1.020 rho=0.77 sig=False
+  iris         1.038 rho=1.06 sig=True
+  psyche       1.055 rho=0.98 sig=True
+  ausonia      1.073 rho=0.57 sig=True
+  julia        1.074 rho=0.70 sig=False
+  kalliope     1.074 rho=0.80 sig=True
+  lutetia      1.076 rho=0.50 sig=True
+  urania       1.091 rho=0.63 sig=True
+  kleopatra    1.169 rho=0.84 sig=True
+thermal N 327 median ratio 0.992
+ pV 0-0.08 N=209 med=0.957 
+ pV 0.08-0.15 N=41 med=1.019 
+ pV 0.15-0.3 N=74 med=1.076 
+ pV 0.3-1 N=3 med=1.621 
+ SPHERE dark(pV<0.1) 0.982 17 bright 1.011 16
+poles rho<0.35: N=25 LCDB n=20 med=25.5 f<20=0.24  D23 n=11 med=28.1  DR4 n=24 med=22.5
+poles 0.35-0.5: N=18 LCDB n=15 med=18.0 f<20=0.44  D23 n=6 med=12.6  DR4 n=18 med=18.5
+poles >=0.5: N=74 LCDB n=71 med=7.9 f<20=0.84  D23 n=20 med=7.6  DR4 n=51 med=16.7
+poles shape_ok: N=91 LCDB n=86 med=8.8 f<20=0.77  D23 n=26 med=8.2  DR4 n=68 med=17.6
+ shape_ok P_source=LCDB N=87 sepLCDB med=8.8 sepDR4 med=17.6
+ shape_ok P_source=DR4 N=4 sepLCDB med=nan sepDR4 med=23.0
+ no lit pole (LCDB & D23 nan) shape_ok: lumen, liguria, alauda
+ DR4 disagree >40 shape_ok:
+   hebe sepDR4=44 mirror=45 sepLCDB=8 dchi2_mirror=87 dchi2_opp=8
+   hygiea sepDR4=54 mirror=44 sepLCDB=26 dchi2_mirror=nan dchi2_opp=54
+   urania sepDR4=89 mirror=45 sepLCDB=5 dchi2_mirror=21 dchi2_opp=28
+   daphne sepDR4=66 mirror=21 sepLCDB=3 dchi2_mirror=198 dchi2_opp=108
+   alexandra sepDR4=46 mirror=17 sepLCDB=9 dchi2_mirror=nan dchi2_opp=34
+   ausonia sepDR4=65 mirror=23 sepLCDB=9 dchi2_mirror=67 dchi2_opp=46
+   vibilia sepDR4=57 mirror=17 sepLCDB=10 dchi2_mirror=48 dchi2_opp=3
+   xanthippe sepDR4=66 mirror=30 sepLCDB=21 dchi2_mirror=20 dchi2_opp=16
+   polyxo sepDR4=43 mirror=22 sepLCDB=8 dchi2_mirror=35 dchi2_opp=6
+   liguria sepDR4=78 mirror=21 sepLCDB=nan dchi2_mirror=23 dchi2_opp=2
+   thia sepDR4=66 mirror=54 sepLCDB=18 dchi2_mirror=91 dchi2_opp=16
+   aspasia sepDR4=84 mirror=14 sepLCDB=16 dchi2_mirror=38 dchi2_opp=3
+   hektor sepDR4=46 mirror=21 sepLCDB=2 dchi2_mirror=306 dchi2_opp=457
+ b/a vs DR4 N 68 r 0.513 medoff -0.005
+ sense: dchi2_opp<9 frac 0.33  dchi2_mirror<9 frac(of non-nan) 0.0
+ most elongated shape_ok:
+   antiope b/a=0.23+-0.04 c/a=0.23 rho=0.46
+   kleopatra b/a=0.33+-0.02 c/a=0.27 rho=0.84
+   hektor b/a=0.43+-0.02 c/a=0.36 rho=0.51
+   protogeneia b/a=0.54+-0.04 c/a=0.54 rho=0.51
+   ausonia b/a=0.60+-0.06 c/a=0.45 rho=0.57
+   niobe b/a=0.62+-0.08 c/a=0.57 rho=0.41
+   emma b/a=0.64+-0.05 c/a=0.64 rho=0.62
+   penelope b/a=0.64+-0.08 c/a=0.46 rho=0.45
+ binary cands: 128 hygiea(True), urania(True), hesperia(True), sappho(True), arethusa(True), hekate(True), iphigenia(True), vala(False), vibilia(True), lucina(True), aemilia(True), lacrimosa(False), philosophia(True), sita(False), eukrate(True), silesia(True), valda(False), anna(False), philia(False), iclea(True), polyxo(True), brucia(False), budrosa(True), eduarda(False), havnia(True), charybdis(True), aeolia(False), persephone(False), bathilde(True), eichsfeldia(True), hamburga(True), hercynia(False), roma(True), emita(True), venetia(True), cava(True), amherstia(True), sylvania(False), rezia(True), preziosa(False), herculina(True), friederike(True), sigelinde(True), phyllis(True), salome(False), emanuela(True), bilkis(False), elly(False), xenia(False), cosima(False), pippa(True), asteria(False), crescentia(False), astarte(False), hippodamia(False), wisibada(False), bohlinia(False), watsonia(True), tjilaki(False), kartvelia(True), gudula(False), tauris(True), seraphina(False), kerstin(False), nansenia(False), el djezair(False), zubaida(False), ricarda(False), alphonsina(True), poesia(False), philippa(True), rosina(False), moultona(False), marlene(False), thomana(False), hale(False), pafuri(False), siberia(False), fragaria(False), euboea(False), arabia(False), aneas(True), imperatrix(False), nanna(False), renzia(False), elyna(False), memoria(False), galanthus(False), ogyalla(False), luthera(True), arosa(False), spiridonia(True), nicole(False), mombasa(False), tubingia(False), tampere(False), oulu(True), palomaa(False), antilochus(True), fanatica(False), hirose(False), pels(False), nevanlinna(False), kaiser(False), schlesinger(False), rumpelstilz(False), aguilar(False), bruwer(False), kashirina(False), deiphobus(False), dufour(False), menzel(False), sampo(False), tanya(False), jackson(False), kevo(False), slavia(False), golson(False), jiangxi(False), annette(False), nostalgia(False), chugainov(False), trelleborg(False), kaidanovskij(False), thoas(False), mackwell(False), 1994 wz3(False), refugium(False)
+--- calibration and reliability
+s_rho by bin {Interval(0.0, 0.25, closed='right'): 0.119, Interval(0.25, 0.35, closed='right'): 0.119, Interval(0.35, 0.5, closed='right'): 0.063, Interval(0.5, 10.0, closed='right'): 0.0}
+ size_ok rho 0.25-0.35: N=203 median e_cal/D=0.138
+ size_ok rho 0.35-0.5: N=128 median e_cal/D=0.085
+ size_ok rho 0.5-10: N=117 median e_cal/D=0.034
+ kleopatra ratio 1.169 sig=True
+ kalliope ratio 1.074 sig=True
+ SPHERE rms without Kleopatra 0.037
+ SPHERE sig N=33 rms=0.046
+ SPHERE nonsig N=9 rms=0.038
+ same-subset D_w N=33 gaia rms 0.046 thermal rms 0.080
+ same-subset D_a N=42 gaia rms 0.044 thermal rms 0.076
+--- thermal: albedo x rho (size_ok); bins pV <0.06, 0.06-0.15, >=0.15
+ D_w all N=327 median 0.992
+  rho 0.25-0.4: 0.953(96)  1.019(41)  1.165(44)
+  rho 0.4-10: 0.946(73)  1.011(40)  1.015(33)
+  rho 0.25-10: 0.951(169)  1.013(81)  1.087(77)
+ D_a all N=448 median 1.028
+  rho 0.25-0.4: 0.971(123)  1.057(60)  1.233(67)
+  rho 0.4-10: 0.956(84)  1.033(60)  1.065(54)
+  rho 0.25-10: 0.967(207)  1.046(120)  1.147(121)
+ SPHERE Gaia/SPHERE by NEOWISE pV: 0.979(8)  1.003(13)  1.013(12)
+ SPHERE NEOWISE/SPHERE by pV: 1.051  1.009  1.029
+--- significance
+ null fits 6141 median b/a 0.74
+  null rho 0-0.25: median b/a 0.55
+  null rho 0.25-0.35: median b/a 0.73
+  null rho 0.35-0.5: median b/a 0.81
+  null rho 0.5-10: median b/a 0.90
+ bins: {(0, 0): {'N': 596, 'M': 1696, 'sig': 14}, (0, 1): {'N': 184, 'M': 531, 'sig': 2}, (1, 0): {'N': 74, 'M': 872, 'sig': 1}, (1, 1): {'N': 189, 'M': 659, 'sig': 8}, (2, 0): {'N': 11, 'M': 519, 'sig': 0}, (2, 1): {'N': 129, 'M': 744, 'sig': 18}, (3, 0): {'N': 11, 'M': 519, 'sig': 5}, (3, 1): {'N': 107, 'M': 601, 'sig': 69}}
+ shape_ok fap max 0.0019, n<35: 5
+--- injections (FAP 0.002 threshold of the object bin)
+ rho 0-0.25: N=650 det=0.04 pole_med=12.8 ba_rms=0.206 ba_bias=-0.107 ca_rms=0.261 D_rms=0.236 D_bias=-0.102
+    ba_true 0-0.7: det=0.07
+    ba_true 0.7-1: det=0.02
+ rho 0.25-0.35: N=359 det=0.19 pole_med=11.1 ba_rms=0.097 ba_bias=-0.032 ca_rms=0.165 D_rms=0.206 D_bias=-0.035
+    ba_true 0-0.7: det=0.28
+    ba_true 0.7-1: det=0.06
+ rho 0.35-0.5: N=161 det=0.55 pole_med=6.9 ba_rms=0.055 ba_bias=-0.011 ca_rms=0.104 D_rms=0.117 D_bias=-0.003
+    ba_true 0-0.7: det=0.79
+    ba_true 0.7-1: det=0.20
+ rho 0.5-10: N=131 det=0.86 pole_med=3.7 ba_rms=0.042 ba_bias=-0.000 ca_rms=0.072 D_rms=0.059 D_bias=-0.007
+    ba_true 0-0.7: det=0.99
+    ba_true 0.7-1: det=0.69
+--- smear refit (SPHERE objects)
+ D change median -0.0156 max 0.0271; pole shift median 1.4
+ SPHERE after smear correction: median 0.982 rms 0.045
+--- transits
+ rate median 6.9, 5-95% 1.4-18.1 mas/s
+ phase 5/50/95 [11.4, 17.0, 24.7]; alpha<10 for rho_med>0.5 objects: 0.0079
+--- poles
+ Dawn separation Ceres 3.8 Vesta 4.5
+ shape_ok LCDB ref classes (0 AO/spacecraft, 1 other, 2 Gaia): {0.0: 51, 1.0: 33, 2.0: 2}  median sep by class: {0.0: 6.6, 1.0: 15.8, 2.0: 27.7}
+ ref authors: {'Vernazza': 32, 'Hanus': 27, 'Durech': 8, 'Viikinkoski': 6, 'Warner': 2, 'Michalowski': 2, 'Kaasalainen': 1, 'Carry': 1}
+ random-axis median vs LCDB pole sets: 54.9
+ random-axis median vs DR4 pole sets: 56.7
+ shape_ok DR4-period objects: N=4 median sepDR4 23.0
+--- sense scan: N=91, best flips sense: 17, dchi2_opp<9 after scan 48 (fixed P 30), median |dchi2_opp| change, median axis shift same sense 0.0
+  ceres: dchi2_opp fixed 6.0 scanned 6.4
+  vesta: dchi2_opp fixed 14.1 scanned 12.3
