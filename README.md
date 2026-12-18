@@ -1,5 +1,9 @@
 # Asteroid sizes, shapes and spin axes from Gaia DR4 angular sizes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25394753.svg)](https://doi.org/10.5281/zenodo.25394753)
+
+Archived on Zenodo: [doi:10.5281/zenodo.25394753](https://doi.org/10.5281/zenodo.25394753) (all versions).
+
 Author: Sehaj Hitesh Chawla (Independent Researcher, Chicago, IL, USA; ORCID [0009-0009-6806-8566](https://orcid.org/0009-0009-6806-8566)).
 
 This repository holds the paper, code and data products for *Sizes, shapes and spin axes of asteroids from the image-profile angular sizes in Gaia Data Release 4*.

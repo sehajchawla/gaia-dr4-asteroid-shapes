@@ -4,6 +4,7 @@ title: "Code and catalog for: Sizes, shapes and spin axes of asteroids from the 
 version: v1.0.0
 date-released: 2026-12-18
 license: MIT
+doi: "10.5281/zenodo.25394753"
 repository-code: "https://github.com/sehajchawla/gaia-dr4-asteroid-shapes"
 authors:
   - family-names: Chawla
