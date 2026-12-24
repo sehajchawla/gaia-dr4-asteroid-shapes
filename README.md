@@ -1,7 +1,9 @@
 # Asteroid sizes, shapes and spin axes from Gaia DR4 angular sizes
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.37966-b31b1b.svg)](https://arxiv.org/abs/2612.37966)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25394753.svg)](https://doi.org/10.5281/zenodo.25394753)
 
+Paper: [arXiv:2612.37966](https://arxiv.org/abs/2612.37966) (astro-ph.EP).
 Archived on Zenodo: [doi:10.5281/zenodo.25394753](https://doi.org/10.5281/zenodo.25394753) (all versions).
 
 Author: Sehaj Hitesh Chawla (Independent Researcher, Chicago, IL, USA; ORCID [0009-0009-6806-8566](https://orcid.org/0009-0009-6806-8566)).
@@ -58,6 +60,36 @@ How to use it:
 ## License
 
 The code is released under the MIT License (see `LICENSE`). The catalog and the other data products derived in this work are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0). The third-party inputs in `obs/` and `lit/` (Gaia DR4 from the ESA Gaia archive, VizieR catalogs, the LCDB) are included for reproducibility and remain subject to the terms of their providers.
+
+
+## How to cite
+
+Please cite the paper, and the Zenodo archive if you use the code or catalog:
+
+```bibtex
+@ARTICLE{Chawla2026,
+       author = {{Chawla}, Sehaj Hitesh},
+        title = "{Sizes, shapes and spin axes of asteroids from the image-profile angular sizes in Gaia Data Release 4}",
+      journal = {arXiv e-prints},
+         year = 2026,
+        month = dec,
+          eid = {arXiv:2612.37966},
+archivePrefix = {arXiv},
+       eprint = {2612.37966},
+ primaryClass = {astro-ph.EP},
+          doi = {10.48550/arXiv.2612.37966}
+}
+
+@SOFTWARE{Chawla2026code,
+       author = {{Chawla}, Sehaj Hitesh},
+        title = "{Code and catalog for: Sizes, shapes and spin axes of asteroids from the image-profile angular sizes in Gaia Data Release 4}",
+    publisher = {Zenodo},
+         year = 2026,
+          doi = {10.5281/zenodo.25394753}
+}
+```
+
+GitHub's "Cite this repository" button uses `CITATION.cff`.
 
 ## Data credits
 

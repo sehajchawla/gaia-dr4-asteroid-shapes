@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this code or catalog, please cite the paper: Chawla, S. H., Sizes, shapes and spin axes of asteroids from the image-profile angular sizes in Gaia Data Release 4."
+message: "If you use this code or catalog, please cite the paper: Chawla, S. H. 2026, Sizes, shapes and spin axes of asteroids from the image-profile angular sizes in Gaia Data Release 4, arXiv:2612.37966."
 title: "Code and catalog for: Sizes, shapes and spin axes of asteroids from the image-profile angular sizes in Gaia Data Release 4"
-version: v1.0.0
-date-released: 2026-12-18
+version: v1.0.1
+date-released: 2026-12-24
 license: MIT
 doi: "10.5281/zenodo.25394753"
 repository-code: "https://github.com/sehajchawla/gaia-dr4-asteroid-shapes"
@@ -19,4 +19,11 @@ preferred-citation:
       given-names: Sehaj Hitesh
       orcid: "https://orcid.org/0009-0009-6806-8566"
   year: 2026
-  notes: "arXiv preprint; identifier to be added once posted."
+  month: 12
+  journal: "arXiv e-prints"
+  doi: "10.48550/arXiv.2612.37966"
+  url: "https://arxiv.org/abs/2612.37966"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.37966"
+      description: "arXiv identifier"
